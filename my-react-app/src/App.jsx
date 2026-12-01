@@ -2,10 +2,7 @@ import ProjectCard from "./components/ProjectCard.jsx"
 import headphonesScreenshot from "../pictures/pic2.png"
 import typingScreenshot from "../pictures/pic1.png"
 import figmaScreenshot from "../pictures/pic3.png"
-import "./App.css"
 import "./components/profile.css"
-import "./components/typeproject.css"
-import "./components/figma.css"
 
 const projects = [
   {
