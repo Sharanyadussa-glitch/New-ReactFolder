@@ -8,9 +8,9 @@ export default function App() {
     <main className="portfolio">
       <h1>Projects</h1>
       <div className="portfolio__grid">
-        <Profile />
-        <Typeproject />
-        <Figma />
+        <Profile Name="Head-Phones" />
+        <Typeproject Name="Typing Project" />
+        <Figma Name="Figma Project" />
       </div>
     </main>
   )
