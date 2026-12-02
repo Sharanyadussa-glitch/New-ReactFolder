@@ -1,8 +1,7 @@
 import {BrowserRouter, Routes, Route} from 'react-router-dom';
 import Home from './Pages/Home.jsx';
 import About from './Pages/About.jsx';
-import Events from './Events.jsx';
-
+import Events from './Pages/Events.jsx';
 import Navbar from './Navbar.jsx';
 
 
