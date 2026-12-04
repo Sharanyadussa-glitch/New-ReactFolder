@@ -5,7 +5,7 @@ import Events from './Pages/Events.jsx';
 import Navbar from './Navbar.jsx';
 import UseState from './Pages/UseState.jsx';
 import OnChange from './Pages/Onchange.jsx';
-
+import Updater from './Pages/updaterFunction.jsx';
 
 
 
