@@ -2,8 +2,17 @@ import { useState } from 'react';
 function Objects() {
   const [person, setPerson] = useState({year: 2023, month: 'January', day: 1,});
   function handleMonthChange(e) {
-    setPerson({...person, month: e.target.value});
+    setPerson(current =>({...current, month: e.target.value}));
   }
+
+  function handleYearChange(e) {
+    setPerson(current =>({...current, year: e.target.value}));
+  }
+
+  function handleDayChange(e) {
+    setPerson(current =>({...current, day: e.target.value}));
+  }
+
   return (
     <div>
       <h2>Current Date: {person.year} {person.month} {person.day}</h2>
