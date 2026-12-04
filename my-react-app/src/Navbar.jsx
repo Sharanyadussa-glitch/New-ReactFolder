@@ -11,7 +11,6 @@ function Navbar() {
         <li><Link to="/updaterfunction">UpdaterFunction</Link></li>
         <li><Link to="/objects">Objects</Link></li>
         <li><Link to="/arraya">Arraya</Link></li>
-        <li><Link to="/popup">Popup</Link></li>
       </ul>
     </nav>
   )

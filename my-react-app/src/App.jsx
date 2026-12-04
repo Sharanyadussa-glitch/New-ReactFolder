@@ -1,14 +1,13 @@
-import {BrowserRouter, Routes, Route} from 'react-router-dom';
+import {BrowserRouter, Navigate, Routes, Route} from 'react-router-dom';
 import Home from './Pages/Home.jsx';
 import About from './Pages/About.jsx';
 import Events from './Pages/Events.jsx';
 import Navbar from './Navbar.jsx';
 import UseState from './Pages/UseState.jsx';
 import OnChange from './Pages/Onchange.jsx';
-import Updater from './Pages/updaterFunction.jsx';
+import Updater from './Pages/UpdaterFunction.jsx';
 import Objects from './Pages/Objects.jsx';
 import Arraya from './Pages/Arraya.jsx';
-import Popup from './Pages/Popup.jsx';
 
 
 
@@ -26,7 +25,7 @@ import Popup from './Pages/Popup.jsx';
         <Route path="/Updaterfunction" element={<Updater />} />
         <Route path="/Objects" element={<Objects />} />
         <Route path="/Arraya" element={<Arraya />} />
-        <Route path="/Popup" element={<Popup />} />
+        <Route path="/popup" element={<Navigate to="/about" replace />} />
       </Routes>
     </BrowserRouter>
     </>
