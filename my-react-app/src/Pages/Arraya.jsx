@@ -7,6 +7,10 @@ function Arraya() {
     setInput(e.target.value);
   };
 
+  function addItem() {
+    setFood(current => [...current, input]);
+    setInput("");
+}
 
   return (
     <div>
@@ -14,10 +18,10 @@ function Arraya() {
       <input type="text" value={input} onChange={(e) => setInput(e.target.value)} />
       <button onClick={addItem}>Add Item</button>
       <ul>
-        {food.map((item, index) => ( <li>{item}</li>))}
-          <li key={index}>{item}</li>
-      
-      </ul>
+    {food.map((item, index) => (
+        <li key={index}>{item}</li>
+    ))}
+</ul>
     
     </div>
   );
