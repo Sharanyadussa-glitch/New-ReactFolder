@@ -7,19 +7,23 @@ function Arraya() {
     setInput(e.target.value);
   };
 
-  function addItem() {
+  const addItem = () => {
     setFood(current => [...current, input]);
     setInput("");
-}
+  };
+
+  const removeItem = (index) => {
+    setFood(current => current.filter((_, i) => i !== index));
+  };
 
   return (
     <div>
       <h1>Shopping List</h1>
-      <input type="text" value={input} onChange={(e) => setInput(e.target.value)} />
+      <input type="text" value={input} onChange={(e) => changeInput(e)} />
       <button onClick={addItem}>Add Item</button>
       <ul>
     {food.map((item, index) => (
-        <li key={index}>{item}</li>
+        <li key={index} onClick={() => removeItem(index)}>{item}</li>
     ))}
 </ul>
     
