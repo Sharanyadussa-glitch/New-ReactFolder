@@ -6,8 +6,9 @@ Events.jsx
 This component handles user events such as clicks and form submissions.
 */
 
- //const handleEvent=() => {
-       // console.log('You clicked the button!');
+ //eg:1, before let count=0;  
+ // *const handleEvent=() => {
+// console.log('You clicked the button!');
     
 
 function Events() {
