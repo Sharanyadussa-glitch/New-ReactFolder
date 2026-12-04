@@ -5,9 +5,10 @@ import Events from './Pages/Events.jsx';
 import Navbar from './Navbar.jsx';
 import UseState from './Pages/UseState.jsx';
 import OnChange from './Pages/Onchange.jsx';
-import Updater from './Pages/updaterFunction.jsx';
+import Updater from './Pages/UpdaterFunction.jsx';
 import Objects from './Pages/Objects.jsx';
 import Arraya from './Pages/Arraya.jsx';
+import Popup from './Pages/Popup.jsx';
 
 
 
@@ -25,6 +26,7 @@ import Arraya from './Pages/Arraya.jsx';
         <Route path="/Updaterfunction" element={<Updater />} />
         <Route path="/Objects" element={<Objects />} />
         <Route path="/Arraya" element={<Arraya />} />
+        <Route path="/Popup" element={<Popup />} />
       </Routes>
     </BrowserRouter>
     </>

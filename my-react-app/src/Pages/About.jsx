@@ -1,4 +1,5 @@
-
+import { useState } from "react"
+import Popup from "./Popup.jsx"
 import ProjectCard from "../components/ProjectCard.jsx"
 import headphonesScreenshot from "../../pictures/pic2.png"
 import typingScreenshot from "../../pictures/pic1.png"
@@ -49,14 +50,23 @@ const projects = [
 ]
 
 export default function About() {
+  const [selectedProject, setSelectedProject] = useState(null)
+
   return (
     <main className="portfolio">
       <h1>Projects</h1>
       <div className="portfolio__grid">
         {projects.map((project) => (
-          <ProjectCard key={project.variant} {...project} />
+          <ProjectCard
+            key={project.variant}
+            {...project}
+            onOpen={() => setSelectedProject(project)}
+          />
         ))}
       </div>
+      {selectedProject && (
+        <Popup {...selectedProject} onClose={() => setSelectedProject(null)} />
+      )}
     </main>
   )
 }

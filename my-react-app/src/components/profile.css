@@ -33,6 +33,7 @@ body {
 }
 
 .project-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -83,7 +84,8 @@ body {
   font-weight: 650;
 }
 
-.project-card a {
+.project-card__open,
+.project-popup__repo {
   margin-top: auto;
   padding: 0.6rem 0.875rem;
   border-radius: 0.625rem;
@@ -92,14 +94,19 @@ body {
   font-size: 0.9rem;
   font-weight: 650;
   text-decoration: none;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
   text-underline-offset: 0.25em;
 }
 
-.project-card a:hover {
+.project-card:hover .project-card__open,
+.project-popup__repo:hover {
   text-decoration: underline;
 }
 
-.project-card a:focus-visible {
+.project-card__open:focus-visible,
+.project-popup__repo:focus-visible {
   outline: 2px solid var(--project-accent);
   outline-offset: 4px;
 }
@@ -120,4 +127,78 @@ body {
   --project-accent: #63478d;
   --project-tint: #f2ecfa;
   --project-border: #daceeb;
+}
+
+.project-card__open::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.project-popup {
+  width: min(100% - 2rem, 42rem);
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  border: 1px solid var(--project-border);
+  border-radius: 1.25rem;
+  color: inherit;
+  background: #fff;
+  overscroll-behavior: contain;
+}
+
+.project-popup::backdrop {
+  background: rgb(36 34 31 / 65%);
+}
+
+.project-popup__content {
+  padding: clamp(1rem, 4vw, 2rem);
+}
+
+.project-popup__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.project-popup__header h2 {
+  margin: 0;
+  color: var(--project-accent);
+}
+
+.project-popup__header button {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--project-border);
+  border-radius: 0.625rem;
+  background: var(--project-tint);
+  color: var(--project-accent);
+  font: inherit;
+  cursor: pointer;
+}
+
+.project-popup__image {
+  display: block;
+  width: 100%;
+  max-height: 20rem;
+  object-fit: contain;
+  border-radius: 0.75rem;
+  background: var(--project-tint);
+}
+
+.project-popup__tools strong {
+  display: block;
+}
+
+.project-popup__details dt {
+  color: var(--project-accent);
+  font-weight: 700;
+}
+
+.project-popup__details dd {
+  margin: 0 0 0.75rem;
+}
+
+.project-popup__repo {
+  display: inline-block;
 }

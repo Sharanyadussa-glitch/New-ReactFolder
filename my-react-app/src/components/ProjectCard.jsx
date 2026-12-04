@@ -3,14 +3,9 @@ export default function ProjectCard({
   variant,
   screenshot,
   screenshotAlt,
-  githubUrl,
-  githubLabel,
   technologies,
   summary,
-  functionality,
-  learned,
-  role,
-  challenges,
+  onOpen,
 }) {
   return (
     <article className={`project-card project-card--${variant}`}>
@@ -18,8 +13,16 @@ export default function ProjectCard({
       <div className="project-card__content">
         <h2>{name}</h2>
         <p className="project-card__tools">{technologies.join(", ")}</p>
-        <p>{summary} {functionality}{role && ` ${role}`} {challenges} {learned}</p>
-        <a href={githubUrl}>{githubLabel}</a>
+        <p>{summary}</p>
+        <button
+          className="project-card__open"
+          type="button"
+          aria-haspopup="dialog"
+          aria-label={`View details for ${name}`}
+          onClick={onOpen}
+        >
+          View details
+        </button>
       </div>
     </article>
   )
