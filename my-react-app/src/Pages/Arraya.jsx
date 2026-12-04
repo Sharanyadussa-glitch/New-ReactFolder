@@ -1,16 +1,12 @@
 import { useState } from 'react';
 
 function Arraya() {
-  const [items, setItems] = useState("");
+  const [input, setInput] = useState("");
   const [food, setFood] = useState(["apple","banana","orange"]);
   const changeInput = (e) => {
     setInput(e.target.value);
   };
 
-  function addItem() {
-    setItems(current => [...current, input]);
-    setInput("");
-  }
 
   return (
     <div>

@@ -7,6 +7,7 @@ import UseState from './Pages/UseState.jsx';
 import OnChange from './Pages/Onchange.jsx';
 import Updater from './Pages/updaterFunction.jsx';
 import Objects from './Pages/Objects.jsx';
+import Arraya from './Pages/Arraya.jsx';
 
 
 
@@ -23,7 +24,7 @@ import Objects from './Pages/Objects.jsx';
         <Route path="/onchange" element={<OnChange />} />
         <Route path="/Updaterfunction" element={<Updater />} />
         <Route path="/Objects" element={<Objects />} />
-        
+        <Route path="/Arraya" element={<Arraya />} />
       </Routes>
     </BrowserRouter>
     </>
