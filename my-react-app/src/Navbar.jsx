@@ -7,6 +7,8 @@ function Navbar() {
         <li><Link to="/about">About</Link></li>
         <li><Link to="/events">Events</Link></li>
         <li><Link to="/usestate">UseState</Link></li>
+        <li><Link to="/onchange">OnChange</Link></li>
+        <li><Link to="/updaterfunction">UpdaterFunction</Link></li>
       </ul>
     </nav>
   )

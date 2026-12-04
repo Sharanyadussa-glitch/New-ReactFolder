@@ -4,6 +4,8 @@ import About from './Pages/About.jsx';
 import Events from './Pages/Events.jsx';
 import Navbar from './Navbar.jsx';
 import UseState from './Pages/UseState.jsx';
+import OnChange from './Pages/Onchange.jsx';
+
 
 
 
@@ -17,6 +19,8 @@ import UseState from './Pages/UseState.jsx';
         <Route path="/about" element={<About />} />
         <Route path="/events" element={<Events />} />
         <Route path="/usestate" element={<UseState />} />
+        <Route path="/onchange" element={<OnChange />} />
+        <Route path="/Updaterfunction" element={<Updater />} />
       </Routes>
     </BrowserRouter>
     </>
