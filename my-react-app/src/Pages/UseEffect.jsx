@@ -1,7 +1,8 @@
 //useEffect(() => UseEffect: A React hook that tells React to run specific code when a component
 //  (1) mounts, (2) re-renders, or (3) the state of a value changes
 //useEffect(function, dependencies) => function: The code to run when the component mounts, re-renders, or the state of a value changes
-import React from "react";
+
+
 import React, { useState, useEffect } from 'react';
 
 function UseEffect() {
