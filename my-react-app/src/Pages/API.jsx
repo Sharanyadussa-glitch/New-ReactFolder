@@ -1,4 +1,4 @@
-import React from "react";
+import React, { usestate, useEffect } from "react";
 
 function API() {
     const fetchData = async () => {
@@ -6,7 +6,8 @@ function API() {
             const response = await fetch('https://official-joke-api.appspot.com/random_joke');
             const data = await response.json();
             console.log(data);
-        } catch (error) {
+        } 
+        catch (error) {
             console.log('Error fetching API data:', error);
         }
     };
