@@ -50,13 +50,31 @@ const projects = [
 ]
 
 export default function About() {
+  const [search, setSearch] = useState("")
   const [selectedProject, setSelectedProject] = useState(null)
+  const query = search.trim().toLowerCase()
+  const filteredProjects = projects.filter(({ name, technologies }) =>
+    [name, ...technologies].some((value) => value.toLowerCase().includes(query))
+  )
 
   return (
     <main className="portfolio">
       <h1>Projects</h1>
+      <div className="portfolio__search" role="search">
+        <label htmlFor="project-search">Search projects</label>
+        <input
+          id="project-search"
+          type="search"
+          placeholder="Try Typing, JavaScript, or CSS"
+          value={search}
+          onChange={(event) => setSearch(event.target.value)}
+        />
+      </div>
+      <p className="portfolio__search-status" role="status">
+        {filteredProjects.length === 0 && "No projects match your search."}
+      </p>
       <div className="portfolio__grid">
-        {projects.map((project) => (
+        {filteredProjects.map((project) => (
           <ProjectCard
             key={project.variant}
             {...project}
