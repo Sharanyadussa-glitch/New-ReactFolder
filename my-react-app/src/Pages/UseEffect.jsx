@@ -3,7 +3,7 @@
 //useEffect(function, dependencies) => function: The code to run when the component mounts, re-renders, or the state of a value changes
 
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from "react";
 
 function UseEffect() {
   const [count, setCount] = useState(0);
@@ -18,7 +18,7 @@ function UseEffect() {
 
   return (
     <div>
-      <h1>Count: {count}</h1>
+      <h1 style={{ color: color }}>Count: {count}</h1>
       <button onClick={() => setCount(count + 1)}>Increment</button>
       <button onClick={() => setCount(count - 1)}>Decrement</button>
       <button onClick={changeColor}>Change Color</button>
