@@ -10,6 +10,9 @@ function API() {
             console.log('Error fetching API data:', error);
         }
     };
+    useEffect(() => {
+        fetchData();
+    }, []);
 
   return (
     <div>
