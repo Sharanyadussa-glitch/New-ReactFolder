@@ -1,4 +1,4 @@
-import React, { usestate, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 
 function API() {
     const [user, setUser] = useState([]);
@@ -12,17 +12,17 @@ function API() {
             console.log('Error fetching API data:', error);
         }
     };
-        useEffect(() => {
-        fetchData();
-     }, []);
-    //const generateUser = () => {
-    //   fetchData();
-    //}
+      // useEffect(() => {
+      //   fetchData();
+      // }, []);
+    const generateUser = () => {
+      fetchData();
+    }
 
   return (
     <div>
       <h1>API Page</h1>
-      <button onClick={fetchData}>Fetch User</button>
+      <button onClick={generateUser}>generateUser</button>
       <p>Name: {user.name}</p>
       <p>Email: {user.email}</p>
     </div>
