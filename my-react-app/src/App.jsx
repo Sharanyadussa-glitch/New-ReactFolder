@@ -8,6 +8,8 @@ import OnChange from './Pages/Onchange.jsx';
 import Updater from './Pages/UpdaterFunction.jsx';
 import Objects from './Pages/Objects.jsx';
 import Arraya from './Pages/Arraya.jsx';
+import Popup from './Pages/Popup.jsx';
+import UseEffect from './Pages/UseEffect.jsx';
 
 
 
@@ -26,6 +28,7 @@ import Arraya from './Pages/Arraya.jsx';
         <Route path="/Objects" element={<Objects />} />
         <Route path="/Arraya" element={<Arraya />} />
         <Route path="/popup" element={<Navigate to="/about" replace />} />
+        <Route path="/useeffect" element={<UseEffect />} />
       </Routes>
     </BrowserRouter>
     </>
