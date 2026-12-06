@@ -10,6 +10,7 @@ import Objects from './Pages/Objects.jsx';
 import Arraya from './Pages/Arraya.jsx';
 import Popup from './Pages/Popup.jsx';
 import UseEffect from './Pages/UseEffect.jsx';
+import API from './Pages/API.jsx';
 
 
 
@@ -29,6 +30,7 @@ import UseEffect from './Pages/UseEffect.jsx';
         <Route path="/Arraya" element={<Arraya />} />
         <Route path="/popup" element={<Navigate to="/about" replace />} />
         <Route path="/useeffect" element={<UseEffect />} />
+        <Route path="/api" element={<API />} />
       </Routes>
     </BrowserRouter>
     </>

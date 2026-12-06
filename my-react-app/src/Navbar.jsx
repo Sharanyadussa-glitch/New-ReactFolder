@@ -13,6 +13,7 @@ function Navbar() {
         <li><Link to="/arraya">Arraya</Link></li>
         <li><Link to="/popup">Popup</Link></li>
         <li><Link to="/useeffect">UseEffect</Link></li>
+        <li><Link to="/api">API</Link></li>
       </ul>
     </nav>
   )
