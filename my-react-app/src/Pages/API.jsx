@@ -12,12 +12,12 @@ function API() {
             console.log('Error fetching API data:', error);
         }
     };
-    // useEffect(() => {
-    //     fetchData();
-    // }, []);
-    const generateJoke = () => {
+        useEffect(() => {
         fetchData();
-    }
+     }, []);
+    //const generateUser = () => {
+    //   fetchData();
+    //}
 
   return (
     <div>
